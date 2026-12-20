@@ -1,0 +1,35 @@
+# secrets and local config
+.env
+.env.*
+!.env.example
+.secrets/
+*.pem
+
+# python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+build/
+dist/
+
+# node
+node_modules/
+frontend/dist/
+
+# local data and output
+*.sqlite3
+*.db
+*.log
+logs/
+backend/evals/results/
+feedback*.jsonl
+
+# editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
